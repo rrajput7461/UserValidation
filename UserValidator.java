@@ -1,9 +1,9 @@
 import java.util.regex.Pattern;
 public class UserValidator {
-    public boolean validatePassword(String password) {
+    public boolean validateEmail(String email) {
         return Pattern.matches(
-                "^(?=.*[A-Z])(?=.*[0-9])(?=[^@#$%^&+=]*[@#$%^&+=][^@#$%^&+=]*$).{8,}$",
-                password
+                "^[a-z]+([._][a-z]+)?@[a-z]+\\.[a-z]{2,}(\\.[a-z]{2})?$",
+                email
         );
     }
 }
