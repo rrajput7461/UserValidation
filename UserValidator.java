@@ -1,6 +1,9 @@
 import java.util.regex.Pattern;
 public class UserValidator {
-    public boolean validateMobile(String mobile) {
-        return Pattern.matches("^[0-9]{2}\\s[0-9]{10}$", mobile);
+    public boolean validatePassword(String password) {
+        return Pattern.matches(
+                "^(?=.*[A-Z])(?=.*[0-9])(?=[^@#$%^&+=]*[@#$%^&+=][^@#$%^&+=]*$).{8,}$",
+                password
+        );
     }
 }
